@@ -1,6 +1,7 @@
-import algoliasearch from "algoliasearch";
+import { algoliasearch } from "algoliasearch";
 import { InstantSearch, Chat } from "react-instantsearch";
 import "instantsearch.css/themes/satellite.css";
+import "./App.css";
 
 const searchClient = algoliasearch(
   import.meta.env.VITE_ALGOLIA_APP_ID,
@@ -9,10 +10,28 @@ const searchClient = algoliasearch(
 
 export default function App() {
   return (
-    <InstantSearch searchClient={searchClient}>
-      <div style={{ maxWidth: "800px", margin: "0 auto", padding: "2rem" }}>
-        <h1 style={{ textAlign: "center" }}>OpenClaw Chat</h1>
-        <Chat agentId={import.meta.env.VITE_ALGOLIA_AGENT_ID} />
+    <InstantSearch
+      searchClient={searchClient}
+      indexName="placeholder_index"
+    >
+      <div className="app-container">
+
+        <h1 className="title">deva</h1>
+
+        <p className="description">
+          Wanna try out OpenClaw without wasting time with scattered setup docs?
+          deva's got you covered! Ask your burning questions and be on your way
+          to setting up your own OpenClaw in no time!
+        </p>
+
+        <div className="chat-wrapper">
+          <Chat agentId={import.meta.env.VITE_ALGOLIA_AGENT_ID} />
+        </div>
+
+       <div className="footer">
+  Made with <span className="highlight">Algolia Studio</span> and professord
+  for <span className="highlight">DEV</span> Algolia Agent Studio Challenge.
+  </div>
       </div>
     </InstantSearch>
   );

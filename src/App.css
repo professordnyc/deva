@@ -1,42 +1,73 @@
-#root {
-  max-width: 1280px;
+/* Page background */
+body {
+  background: #0d0d0d;
+  color: white;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main layout container */
+.app-container {
+  max-width: 900px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 3rem 1rem;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Title with Molty red accent */
+.title {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #ff3b30; /* Molty red */
+  position: relative;
+  display: inline-block;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Thin underline under the title */
+.title::after {
+  content: "";
+  display: block;
+  width: 60%;
+  height: 3px;
+  background: #ff3b30;
+  margin: 0.5rem auto 1.5rem;
+  border-radius: 2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Description text */
+.description {
+  font-size: 1.25rem;
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+  opacity: 0.9;
 }
 
-.card {
-  padding: 2em;
+/* Chat widget wrapper */
+.chat-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
 }
 
-.read-the-docs {
-  color: #888;
+.chat-wrapper > div {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 4rem;          /* more breathing room */
+  padding-bottom: 2rem;      /* pushes it visually toward the bottom */
+  font-size: 0.85rem;
+  opacity: 0.8;
+  color: #ff3b30;            /* Molty red for the base text */
+}
+
+/* Make Algolia Studio + DEV white */
+.footer .highlight {
+  color: white;
+  font-weight: 500;
 }
