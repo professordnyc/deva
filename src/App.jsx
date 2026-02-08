@@ -1,6 +1,5 @@
 import algoliasearch from "algoliasearch";
-import { InstantSearch } from "react-instantsearch";
-import { Chat } from "@algolia/react-instantsearch-widget-chat";
+import { InstantSearch, Chat } from "react-instantsearch";
 import "instantsearch.css/themes/satellite.css";
 
 const searchClient = algoliasearch(
