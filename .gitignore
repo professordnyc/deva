@@ -14,10 +14,14 @@ node_modules/
 dist/
 dist-ssr/
 
-# Local env files
+# Local env files (ignored)
 .env
 .env.local
 .env.*.local
+
+# Allow the example env file to be tracked
+!.env.example
+
 
 # Vite cache
 .vite/
